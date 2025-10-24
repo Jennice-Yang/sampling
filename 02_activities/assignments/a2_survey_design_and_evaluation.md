@@ -21,7 +21,7 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
+1. Sample type: 
 2. Sample size
 3. Target population
 4. Sampling frame
@@ -40,38 +40,69 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#3`
 
 Describe the purpose of your survey:
-```
-write your answer here...
-```
+
+This survey investigates how age relates to musical taste by combining cross-sectional comparisons across age cohorts with within-person comparisons across life stages. It measures current genre preferences, retrospective reports of key life-stage preferences, and perceptions of popular music (familiarity, liking, perceived quality, and nostalgia) to estimate how much and in what ways age influences what people like and how they evaluate popular music. 
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
+
+Target populations: Residents aged 15 + in different regions in GTA
+Sampling Frame: Address-based for broad coverage + targeted online recruitment to reach variety of people with different background
+Sampling Units: Individuals (One per household)
+Sampling Strategy: Multistage: Use a prospective panel and streaming/behavioural subsystem. 
+                    Address-based sample stratified by age cohorts to have cross-sectional baseline, and invite a large consented subsystem who agree to (a) short periodic follow-ups and (b) passively share listening metadata or allow short experience-sampling (probability subsampling for the longitudinal consent group); supplement with quota-based online recruitment for younger strata. Apply post-stratification weights; oversample for panel consent to achieve target longitudinal study numbers.
 
 Your 5-10 question survey:
-```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+
+1) Consent to particiaption
+2) Age (Birth Year)
+3) Listening frequency in the past 7 days/month
+4) Top current artists that listened to most in the past week/month
+5) short audio liking task (present several different genres existing)
+6) Retropective anchors with context (at approx. age of 10, 15, 20, 30, 40, 50...)
+7) Perceived popularity & quality (Rate agreement) 
+8) Emotional connection & nostalgia ("How strongly does music from your teens evoke emotion or memory compared with music you hear now?") 
+9) Stability timeline (life-course event mapping - indication of core music taste change depending on life period)
+10) Optional follow-up & passive data (allowing the research team to recontact for follow-up or providing anonymous streaming data for research)
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Probability sample survey with a cross-sectional design
+
+2. Sample size : 80,000 individuals (60,000 regular sample, 20,000 oversample)
+
+3. Target population: All individuals 15 years of age and older in Canada, excluding residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves.
+
+4. Sampling frame: Two-phase design based on the 2021 Census of population. The second phase corresponds to the sample of persons selected for the survey.
+
+5. Survey mode(s): Mixed-mode data collection (Electronic Questionnaire & Computer assisted telephone interview)
+
+6. Timeline: Data collected: September 15, 2023 - March 30, 2024 \ Data Released: June 23, 2025 \ Reference period: 12 months preceding the interview date
+
+7. Response rate: 40.9% (42.2% for the regular sample, 37.1% for the oversample)
+
+8. Weights: Adjusted weighting factor: For the 'rejecting' of a proportion of respondents that are not volunteers, the person weight for respondents that are not 'rejected and are not volunteers is multiplied by a factor. It was done so that the weighted income distribution of 2023 SGVP matched the 2022 CIS distribution by province. In addition: bootstrap weights have been created for the purpose of design-based variance estimation.
+
+9. Data processing: Used the SSPE to allow subject matter and survey support staff to specify and run the processing of the survey in a timely fashion with high quality outputs. It is a structured environment that monitors the processing of data, ensuring best practices and harmonized business processes are followed. Automated and manual edits performed at various stages of processing at macro and mico levels. Data verification was carried out using consistency and flow edits. A series of checks were done to ensure the consistency of the survey data. Flow edits were used to ensure respondents followed the correct path and fix off-path situations. Most error detection was done through pre-determined edits programmed into the EQ system. 
+
+10. Cleaning, imputation, etc: 
+    Donor imputation (main method): missing values filled using records with similar characteristics.
+    Mean imputation: used in rare cases where donor imputation wasn’t possible.
+    Imputation was carried out in 4 blocks:
+        1) imputation of personal income and family income; 2) imputation of variables related to donations; 3) imputation of the formal volunteering variables; and 4) imputation of the informal volunteering variables.
+
+11. Sources of error: 
+    Sampling error: inevitable due to using a sample instead of a census. Estimated using Bootstrap methods. 
+    Non-sampling errors: Coverage error, Nonresponse error, Response error, Processing error.
+
+12. Limitations, known biases, etc: Excludes residents in territories, institutions, and reserves limits the generalizability. Voluntary participation may introduce self-selection bias. Non-reponse bias is possible. Linked administrative data depend on respondent consent, introducing potential missing income bias. smaller population groups may still face higher variance estimates despite oversampling. 
+
+13. Link to documentation and any additional sources used: Primary source: Statistics Canada. Survey on Giving, Volunteering and Participating (SGVP) 2023, 2021 Census of Population, Canadian Income Survey 
 ```
 
 ## Rubric
